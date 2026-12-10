@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Menu TV</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Barlow:wght@600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/menu.css" id="menu-css">
+<style>
+  html, body { margin: 0; height: 100%; background: #000; overflow: hidden; cursor: none; }
+  #stage { position: absolute; left: 50%; top: 50%; width: 1920px; height: 1080px; transform-origin: center center; }
+  #stage > .slide { position: absolute; inset: 0; animation: fadein .6s ease both; }
+  @keyframes fadein { from { opacity: 0; } to { opacity: 1; } }
+  #msg { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; color: #888; font: 600 28px/1.4 system-ui, sans-serif; text-align: center; }
+</style>
+</head>
+<body data-theme="white">
+<div id="stage"></div>
+<div id="msg"></div>
+
+<script>
+/*
+  Menu TV player.
+  Open  tv.html?screen=1  (1 to 5) on each TV.
+  Which pages each screen shows is set in screens.json.
+  Preview a single page with  tv.html?page=frutas&theme=dark
+  The player checks for changes every few seconds and updates by itself.
+*/
+(function () {
+  const qs = new URLSearchParams(location.search);
+  const screenId = qs.get('screen') || '1';
+  const previewPage = qs.get('page');
+  const stage = document.getElementById('stage');
+  const msg = document.getElementById('msg');
+  const CACHE_KEY = 'menu-tv-cache-' + (previewPage || screenId);
+
+  let state = { config: null, pages: {}, playlist: [], index: 0, timer: null, signature: '' };
+
+  // ---- Fit the 1920x1080 board to any screen ----
+  function fit() {
+    const s = Math.min(innerWidth / 1920, innerHeight / 1080);
+    stage.style.transform = `translate(-50%, -50%) scale(${s})`;
+  }
+  addEventListener('resize', fit);
+  fit();
+
+  // ---- Network helpers (always skip the cache so edits show up) ----
+  async function getText(url) {
+    const sep = url.includes('?') ? '&' : '?';
+    const r = await fetch(url + sep + 't=' + Date.now(), { cache: 'no-store' });
+    if (!r.ok) throw new Error(url + ' → ' + r.status);
+    return r.text();
+  }
+
+  async function loadEverything() {
+    const configText = await getText('screens.json');
+    const config = JSON.parse(configText);
+    let playlist, seconds;
+    if (previewPage) {
+      playlist = [previewPage]; seconds = 0;
+    } else {
+      const sc = config.screens[screenId];
+      if (!sc) throw new Error('screens.json has no screen "' + screenId + '"');
+      playlist = sc.show; seconds = sc.seconds || 10;
+      if (sc.theme) config.theme = sc.theme;
+    }
+    if (qs.get('theme')) config.theme = qs.get('theme');
+    const pages = {};
+    await Promise.all(playlist.map(async name => { pages[name] = await getText('pages/' + name + '.html'); }));
+    const css = await getText('css/menu.css');
+    return { config, playlist, seconds, pages, css, signature: configText + '\u0000' + css + '\u0000' + playlist.map(n => pages[n]).join('\u0000') };
+  }
+
+  // ---- Drawing ----
+  function show(i) {
+    const name = state.playlist[i];
+    const el = document.createElement('div');
+    el.className = 'slide';
+    el.innerHTML = state.pages[name] || '';
+    stage.appendChild(el);
+    const old = [...stage.children].filter(c => c !== el);
+    setTimeout(() => old.forEach(o => o.remove()), 700);
+  }
+
+  function apply(data) {
+    const cssChanged = state.css !== undefined && state.css !== data.css;
+    if (cssChanged) { location.reload(); return; }
+    state = { ...state, ...data };
+    document.body.dataset.theme = data.config.theme || 'white';
+    msg.textContent = '';
+    clearInterval(state.timer);
+    state.index = Math.min(state.index, data.playlist.length - 1);
+    if (state.index < 0) state.index = 0;
+    show(state.index);
+    if (data.playlist.length > 1 && data.seconds > 0) {
+      state.timer = setInterval(() => {
+        state.index = (state.index + 1) % state.playlist.length;
+        show(state.index);
+      }, data.seconds * 1000);
+    }
+  }
+
+  async function refresh(first) {
+    try {
+      const data = await loadEverything();
+      if (data.signature !== state.signature) {
+        apply(data);
+        try { localStorage.setItem(CACHE_KEY, JSON.stringify(data)); } catch (e) {}
+      }
+    } catch (err) {
+      console.warn('Menu update failed, keeping what is on screen:', err);
+      if (first) {
+        // No network at power-on: show the last menu we saved.
+        const saved = localStorage.getItem(CACHE_KEY);
+        if (saved) apply(JSON.parse(saved));
+        else msg.textContent = 'Waiting for internet… (' + err.message + ')';
+      }
+    }
+    const every = (state.config && state.config.checkEverySeconds) || 30;
+    setTimeout(() => refresh(false), every * 1000);
+  }
+
+  refresh(true);
+
+  // Fresh start every 6 hours keeps long-running TV browsers healthy.
+  setTimeout(() => location.reload(), 6 * 60 * 60 * 1000);
+})();
+</script>
+</body>
+</html>

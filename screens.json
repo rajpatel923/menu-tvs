@@ -1,0 +1,15 @@
+{
+  "theme": "white",
+  "checkEverySeconds": 30,
+  "screens": {
+    "1": { "name": "Top left",      "show": ["frutas"] },
+    "2": { "name": "Top middle",    "show": ["krazy"] },
+    "3": { "name": "Top right",     "show": ["raspas"] },
+    "4": { "name": "Bottom left",   "show": ["icecream"] },
+    "5": { "name": "Bottom right",  "show": [
+      "photo-fruit-1", "photo-fruit-2", "photo-fruit-3",
+      "photo-food-1", "photo-food-2", "photo-food-3",
+      "photo-sweets-1", "photo-sweets-2", "photo-sweets-3"
+    ], "seconds": 10 }
+  }
+}
