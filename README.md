@@ -18,31 +18,46 @@ edits by itself within about 30 seconds.
 
 | File | What it is |
 |---|---|
-| `pages/frutas.html`, `krazy.html`, `raspas.html`, `icecream.html` | The menu text and prices. **This is what you edit.** |
+| `menu.json` | **All names, prices, translations, descriptions and flavor lists. This is what you edit.** |
+| `screens.json` | Which TV shows which board, the theme (`white` or `dark`), and how many seconds each slide stays up |
+| `pages/frutas.html`, `krazy.html`, `raspas.html`, `icecream.html` | The layout of each board: where each item sits. Only touch these to move or add an item. |
 | `pages/photo-*.html` | The photo slides for TV 5 |
-| `screens.json` | Which TV shows which page, the theme (`white` or `dark`), and how many seconds each slide stays up |
-| `css/menu.css` | Colors, fonts and layout |
+| `css/menu.css` | Colors, fonts and sizes |
 | `tv.html` | The player each TV opens |
 | `index.html` | A preview of the whole wall for your laptop |
 | `images/` | Put food photos here |
 
-## Editing the menu
+## Editing the menu (menu.json)
 
-Open the page file and change the text. One item looks like this:
+Each item looks like this:
 
-```html
-<div class="ln"><span class="nm">Fresas con Crema</span><span class="p">6.99</span><span class="p">7.99</span><span class="p">8.99</span></div>
+```json
+"fresas-con-crema": { "name": "Fresas con Crema", "prices": ["6.99", "7.99", "8.99"], "desc": "Strawberries with homemade cream" },
 ```
 
-`nm` is the item name; each `p` is a price (SM, MD, LG). Save, push (see below),
-and the TVs update within about 30 seconds.
+- `prices`: SM, MD, LG in order. Use `""` for a size you don't sell, e.g. `["", "8.99", "9.99"]`.
+- `es`: the Spanish (or second-language) line under the name.
+- `desc`: the smaller description line. Use a list `["line 1", "line 2"]` for two lines.
+- **Sold out:** add `"soldOut": true` → the name gets crossed out and "SOLD OUT" replaces the prices.
+  Remove it (or set it to `false`) when the item is back.
+- Flavor lists are under `"lists"`: add or remove names in the list.
 
-Or just tell Claude Code: *"raise all Raspas prices by 50 cents"*, *"mark Bionico sold out"*.
+Save, push (see below), and the TVs update within about 30 seconds.
+
+**Typo safety:** if `menu.json` has a mistake (a missing comma or quote), the TVs ignore it and keep
+showing the last good menu. Your laptop preview will look unchanged; fix the typo and push again.
+https://jsonlint.com will point at the exact line.
+
+Or just tell Claude Code: *"raise all raspa prices by 50 cents"*, *"mark Bionico sold out"*.
+
+**Add a new item:** add it to `menu.json` with a new id, then add `<div data-item="your-id"></div>` in the
+right spot in that board's page file. If a page names an id that `menu.json` doesn't have, a red label
+shows on the board so you notice it on the preview.
 
 **Switch theme:** in `screens.json` set `"theme": "dark"` or `"white"`.
 To change only one TV, add `"theme": "dark"` to that screen.
 
-**Move a menu to another TV:** change `"show"` in `screens.json`.
+**Move a board to another TV:** change `"show"` in `screens.json`.
 
 **Add a photo:** put `mangonada.jpg` in `images/`, then in the slide file replace
 `<div class="pic empty">PHOTO</div>` with
@@ -68,7 +83,8 @@ http://localhost:8765/tv.html?page=krazy&theme=dark for one board.
 
 Each TV's address is then `https://YOUR-USERNAME.github.io/menu-tvs/tv.html?screen=1` (2, 3, 4, 5).
 
-From then on, every edit is just: save → `git commit -am "new prices"` → `git push`.
+From then on, every edit is just: edit `menu.json` → save → `git commit -am "new prices"` → `git push`.
+Or edit `menu.json` right on github.com (pencil icon → Commit changes). No laptop setup needed.
 GitHub publishes in under a minute and the TVs update within the next 30 seconds.
 
 (Cloudflare Pages works the same way and is also free, if you prefer it.)

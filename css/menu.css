@@ -107,3 +107,16 @@
 
 /* Wider price columns for sections with 5-digit prices like 10.00 */
 .wide .p, .wide .sz { min-width: 112px; }
+
+/* Hot Food: wider COMBO column */
+.combo .ln .p:last-child, .combo .hr .sz:last-child { min-width: 116px; }
+
+/* Party tray rows (items with "sizes" in menu.json) */
+.tray { display: flex; align-items: center; gap: 22px; }
+
+/* "soldOut": true in menu.json */
+.sold .nm { opacity: .45; text-decoration: line-through; text-decoration-thickness: 3px; }
+.sold .p.out { color: var(--ink); font-size: 30px; letter-spacing: .08em; min-width: 0; }
+
+/* An id in a page that menu.json doesn't have. Shows up so you notice it on the laptop preview. */
+.missing { color: #fff; background: #d00; font: 700 24px/1.4 system-ui, sans-serif; padding: 2px 8px; border-radius: 4px; }

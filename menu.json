@@ -1,0 +1,94 @@
+{
+  "frutas": {
+    "items": {
+      "mix-fruit-cup":     { "name": "Mix Fruit Cup", "prices": ["4.59", "5.55", "6.99"], "es": "Vaso de Fruta Mixta", "desc": "Watermelon, cantaloupe, pineapple, cucumber, apple, strawberry, banana & grapes" },
+      "copa-de-todo":      { "name": "Copa de Todo", "prices": ["4.99", "5.99", "6.99"], "es": "A Little of Everything", "desc": "11 fruits: watermelon, pineapple, coconut, kiwi, strawberry, cherry & more" },
+      "tornado-rusas":     { "name": "Tornado & Rusas", "prices": ["6.99", "7.99", "8.99"], "es": "Picadito con Jugo de Naranja", "desc": "Watermelon, pineapple, cucumber & coconut in orange juice" },
+
+      "fresas-con-crema":  { "name": "Fresas con Crema", "prices": ["6.99", "7.99", "8.99"], "desc": "Strawberries with homemade cream" },
+      "bananas-con-crema": { "name": "Bananas con Crema", "prices": ["6.99", "7.99", "8.99"], "desc": "Bananas with homemade cream" },
+      "escamocha":         { "name": "Escamocha", "prices": ["6.99", "7.99", "8.99"], "desc": "Mixed fruit with yogurt, honey & granola" },
+      "bionico":           { "name": "Bionico", "prices": ["", "8.99", "9.99"], "desc": "Mixed fruit & homemade cream, topped with nuts" },
+      "lancha":            { "name": "Lancha", "prices": ["10.99"], "desc": "Fruit boat piled with 11 different fruits" },
+      "banana-pudding":    { "name": "Banana Pudding", "prices": ["7.99", "8.99", "9.99"], "es": "Pudín de Plátano" },
+
+      "single-fruit-a":    { "names": ["Mango", "Grape · Uva", "Jícama", "Papaya", "Honeydew · Melón"], "prices": ["5.99", "6.99", "8.99"] },
+      "single-fruit-b":    { "names": ["Strawberry · Fresa", "Peach · Durazno", "Cherry · Cereza", "Coconut · Coco", "Kiwi"], "prices": ["5.99", "7.99", "9.99"] },
+
+      "fruit-trays":       { "name": "Fruit Trays", "es": "Charolas de Fruta", "sizes": ["32 OZ", "48 OZ", "80 OZ", "160 OZ", "320 OZ"], "prices": ["10.00", "15.00", "23.00", "35.00", "55.00"] },
+      "sandwich-tray":     { "name": "Sandwich Tray", "es": ["Ham, Turkey OR Chicken", "Salad"], "sizes": ["SM", "MD", "LG"], "prices": ["28.00", "38.00", "58.00"] },
+      "vegetable-tray":    { "name": "Vegetable Tray", "es": "Charola de Verduras" }
+    }
+  },
+
+  "krazy": {
+    "items": {
+      "krazy-chamoy-apple": { "name": "Krazy Chamoy Apple", "prices": [""], "es": "Manzana Krazy con Chamoy" },
+      "krazy-mango":        { "name": "Krazy Mango", "prices": [""], "es": "Mango Krazy" },
+      "krazy-pineapple":    { "name": "Krazy Pineapple", "prices": [""], "es": "Piña Krazy" },
+      "krazy-watermelon":   { "name": "Krazy Watermelon", "prices": [""], "es": "Sandía Krazy" },
+      "krazy-cucumber":     { "name": "Krazy Cucumber", "prices": [""], "es": "Pepino Krazy" },
+      "krazy-pickle":       { "name": "Krazy Pickle", "prices": [""], "es": "Pepinillo Krazy" },
+      "mangonada":          { "name": "Mangonada", "prices": [""] },
+
+      "corn-cup":           { "name": "Corn Cup", "prices": ["4.99", "5.99", "6.99"], "es": "Elote en Vaso", "desc": "Corn, mayo, cheese, lime, chile & lemon pepper" },
+      "shrimp-cocktail":    { "name": "Shrimp Cocktail", "prices": ["10.00", "11.00", "12.00"], "es": "Coctel de Camarón", "desc": "Shrimp, tomato, cilantro, onion, avocado, chile & homemade sauce" },
+      "nachos":             { "name": "Nachos & Cheese", "prices": ["5.99"], "es": "Nachos con Queso" },
+      "hot-cheetos":        { "name": "Hot Cheetos & Cheese", "prices": ["5.99"], "es": "Hot Cheetos con Queso", "desc": "Add jalapeños to either · Con jalapeños" },
+
+      "sandwich":           { "name": "Sandwich", "prices": ["5.55", "6.99"], "es": "Sándwich", "desc": ["Chicken salad, grilled chicken, ham or turkey with avocado, lettuce, tomato, pickle, mayo & cheese", "On white, wheat, croissant or French bread"] },
+      "frito-pie":          { "name": "Frito Pie", "prices": ["5.99", "6.99"] },
+      "hot-dog":            { "name": "Hot Dog", "prices": ["3.99", "6.99"], "es": "Con chili y queso o estilo mexicano", "desc": "Chili cheese or Mexican style" },
+
+      "pickle":             { "name": "Pickle", "prices": ["1.99"], "es": "Pepinillo" },
+      "chamoy-pickle":      { "name": "Chamoy Pickle", "prices": ["2.99"], "es": "Pepinillo con Chamoy" },
+      "chamoy-pickle-2":    { "name": "Chamoy Pickle", "prices": ["3.99"], "es": "Sour Pepinillo" },
+      "cucumber-pickle-juice": { "name": "Cucumber w/ Pickle Juice", "prices": ["5.99"], "es": "Jugo de Pepinillo" }
+    },
+    "text": {
+      "combo-includes": "chips & drink"
+    }
+  },
+
+  "raspas": {
+    "items": {
+      "raspa":            { "name": "Raspa", "prices": ["3.99", "4.59", "4.99"], "es": "Snow Cone" },
+      "raspa-with-extra": { "name": "Raspa with Ice Cream / Cream / Pickle Deli", "prices": ["5.99"], "es": "Raspa con Nieve / Crema / Pickle Deli" },
+      "agua-fresca":      { "name": "Agua Fresca", "prices": ["2.99", "3.99", "4.99"] }
+    },
+    "lists": {
+      "agua-flavors": [
+        { "name": "Sandía", "es": "Watermelon" }, { "name": "Melón", "es": "Cantaloupe" }, { "name": "Piña", "es": "Pineapple" },
+        { "name": "Fresa", "es": "Strawberry" }, { "name": "Limonada", "es": "Lemonade" }, { "name": "Pepino", "es": "Cucumber" }
+      ],
+      "fruit-flavors": ["Banana", "Blueberry", "Blue Coconut", "Cherry", "Wild Cherry", "Grape", "Green Apple", "Lemon", "Lime", "Mango", "Orange", "Piña Colada", "Pineapple", "Pink Lemonade", "Strawberry", "Watermelon"],
+      "mexican-flavors": ["Angelito", "Chamoy", "Chamoyada", "Diablito", "Leche Canela", "Margarita", "Pickle", "Tamarindo"],
+      "candy-flavors": ["Bahama Mama", "Blue Raspberry", "Blue Bubblegum", "Pink Bubblegum", "Candy Apple", "Cotton Candy", "Rainbow", "Root Beer", "Tiger Blood", "Tutti Frutti", "Zephyr"],
+      "sugar-free": ["Cherry", "Strawberry", "Blue Coconut"],
+      "toppings": ["Salt · Sal", "Chile", "Chamoy", "Pickle"]
+    }
+  },
+
+  "icecream": {
+    "items": {
+      "milkshake":      { "name": "Milkshake", "prices": ["4.99", "5.99", "6.99"], "es": "Malteada" },
+      "add-protein":    { "name": "Add Protein", "prices": ["+$1"], "es": "Agrega Proteína" },
+      "special-freeze": { "name": "Special Freeze", "prices": ["5.99", "6.99", "7.99"], "es": "Frappé Especial" },
+      "fruity-freeze":  { "name": "Fruity Freeze", "prices": ["4.99", "5.99", "6.99"], "es": "Frappé de Fruta" },
+
+      "ice-cream":      { "name": "Ice Cream", "prices": ["3.99", "4.99", "5.99"], "es": "Nieve" },
+      "sundae":         { "name": "Sundae", "prices": ["4.99", "5.99", "6.99"], "es": "Copa de Nieve" },
+      "fruity-sundae":  { "name": "Fruity Sundae", "prices": ["4.99", "5.99", "6.99"], "es": "Copa de Nieve con Fruta" },
+      "banana-split":   { "name": "Banana Split", "prices": ["6.99", "7.99", "8.99"], "es": "Split de Plátano" },
+      "float":          { "name": "Float", "prices": ["6.99", "7.99", "8.99"], "es": "Refresco con Nieve" },
+      "vanilla-wafer":  { "name": "Vanilla Wafer", "prices": ["6.99", "7.99", "8.99"], "es": "Galleta de Vainilla" },
+      "monkey-mocha":   { "name": "Monkey Mocha", "prices": ["6.99", "7.99", "8.99"] },
+      "waffle-sundae":  { "name": "Waffle Sundae", "prices": ["7.99"], "es": "Waffle con Nieve" }
+    },
+    "lists": {
+      "shake-flavors": ["Banana", "Banana Nut", "Black Cherry", "Blueberry", "Butter Pecan", "Cantaloupe", "Cherry Vanilla", "Chocolate", "Chocolate Chip", "Coconut", "Cookie Dough", "Cookies & Cream", "Crunch", "Dr Pepper", "Mango", "Mint", "Peanut Butter", "Piña Colada", "Pistachio", "Praline", "Strawberry", "Strawberry Shortcake"],
+      "special-freeze-flavors": ["Cappuccino", "Piña Colada", "Strawberry Daiquiri", "Strawberry Margarita"],
+      "fruity-freeze-flavors": ["Watermelon", "Pineapple", "Cantaloupe", "Grape", "Apple", "Banana", "Cherry", "Kiwi", "Strawberry", "Orange"]
+    }
+  }
+}

@@ -1,7 +1,6 @@
-<!-- TV 3 · RASPAS & AGUAS FRESCAS
-     How to edit: change any text or price between the tags and save.
-     Flavor lists: add or remove a <span>Flavor</span>. If a column gets too long,
-     raise the number in grid-template-rows:repeat(N, ...). -->
+<!-- TV 3 · RASPAS & AGUAS FRESCAS — layout only.
+     Names, prices and flavor lists come from menu.json → "raspas".
+     If a flavor column gets too long, raise N in grid-template-rows:repeat(N, ...). -->
 <div class="board ac-teal">
 
   <header class="top"><h1>RASPAS</h1><div class="sub">Snow Cones &amp; Aguas Frescas</div></header>
@@ -11,22 +10,15 @@
     <div class="col" style="gap:16px">
       <div class="hd"><div class="hr"><h2>Raspas</h2><span class="sz">SM</span><span class="sz">MD</span><span class="sz">LG</span></div><div class="hs">Snow Cones</div></div>
       <div class="list" style="gap:12px">
-        <div><div class="ln"><span class="nm">Raspa</span><span class="p">3.99</span><span class="p">4.59</span><span class="p">4.99</span></div><div class="es">Snow Cone</div></div>
-        <div><div class="ln"><span class="nm" style="font-size:42px">Raspa with Ice Cream / Cream / Pickle Deli</span><span class="p">5.99</span></div><div class="es">Raspa con Nieve / Crema / Pickle Deli</div></div>
+        <div data-item="raspa"></div>
+        <div data-item="raspa-with-extra" data-size="42"></div>
       </div>
     </div>
 
     <div class="col" style="gap:16px">
       <div class="hd"><div class="hr"><h2>Aguas Frescas</h2><span class="sz">SM</span><span class="sz">MD</span><span class="sz">LG</span></div><div class="hs">Fresh Fruit Waters</div></div>
-      <div class="ln"><span class="nm">Agua Fresca</span><span class="p">2.99</span><span class="p">3.99</span><span class="p">4.99</span></div>
-      <div style="display:grid;grid-template-columns:repeat(3, minmax(0, 1fr));gap:14px 32px">
-        <div><div class="nm" style="font-size:38px">Sandía</div><div class="es">Watermelon</div></div>
-        <div><div class="nm" style="font-size:38px">Melón</div><div class="es">Cantaloupe</div></div>
-        <div><div class="nm" style="font-size:38px">Piña</div><div class="es">Pineapple</div></div>
-        <div><div class="nm" style="font-size:38px">Fresa</div><div class="es">Strawberry</div></div>
-        <div><div class="nm" style="font-size:38px">Limonada</div><div class="es">Lemonade</div></div>
-        <div><div class="nm" style="font-size:38px">Pepino</div><div class="es">Cucumber</div></div>
-      </div>
+      <div data-item="agua-fresca"></div>
+      <div data-list="agua-flavors" data-size="38" style="display:grid;grid-template-columns:repeat(3, minmax(0, 1fr));gap:14px 32px"></div>
     </div>
 
   </div>
@@ -36,30 +28,24 @@
     <div style="flex:1;min-height:0;display:grid;grid-template-columns:2fr 1fr 2fr 1fr;gap:40px">
       <div class="fg">
         <div class="gl">Fruit · Fruta</div>
-        <div class="fl" style="grid-template-rows:repeat(8, minmax(0, 1fr))">
-          <span>Banana</span><span>Blueberry</span><span>Blue Coconut</span><span>Cherry</span><span>Wild Cherry</span><span>Grape</span><span>Green Apple</span><span>Lemon</span><span>Lime</span><span>Mango</span><span>Orange</span><span>Piña Colada</span><span>Pineapple</span><span>Pink Lemonade</span><span>Strawberry</span><span>Watermelon</span>
-        </div>
+        <div class="fl" data-list="fruit-flavors" style="grid-template-rows:repeat(8, minmax(0, 1fr))"></div>
       </div>
       <div class="fg">
         <div class="gl">Mexican Favorites</div>
-        <div class="fl" style="grid-template-rows:repeat(8, minmax(0, 1fr))">
-          <span>Angelito</span><span>Chamoy</span><span>Chamoyada</span><span>Diablito</span><span>Leche Canela</span><span>Margarita</span><span>Pickle</span><span>Tamarindo</span>
-        </div>
+        <div class="fl" data-list="mexican-flavors" style="grid-template-rows:repeat(8, minmax(0, 1fr))"></div>
       </div>
       <div class="fg">
         <div class="gl">Candy &amp; Classics · Dulces</div>
-        <div class="fl" style="grid-template-rows:repeat(6, minmax(0, 1fr))">
-          <span>Bahama Mama</span><span>Blue Raspberry</span><span>Blue Bubblegum</span><span>Pink Bubblegum</span><span>Candy Apple</span><span>Cotton Candy</span><span>Rainbow</span><span>Root Beer</span><span>Tiger Blood</span><span>Tutti Frutti</span><span>Zephyr</span>
-        </div>
+        <div class="fl" data-list="candy-flavors" style="grid-template-rows:repeat(6, minmax(0, 1fr))"></div>
       </div>
       <div class="fg" style="gap:18px">
         <div class="fg" style="flex:1">
           <div class="gl">Sugar-Free · Sin Azúcar</div>
-          <div class="fl" style="grid-template-rows:repeat(3, minmax(0, 1fr))"><span>Cherry</span><span>Strawberry</span><span>Blue Coconut</span></div>
+          <div class="fl" data-list="sugar-free" style="grid-template-rows:repeat(3, minmax(0, 1fr))"></div>
         </div>
         <div class="fg" style="flex:1">
           <div class="gl">Toppings · Extras</div>
-          <div class="fl" style="grid-template-rows:repeat(4, minmax(0, 1fr))"><span>Salt · Sal</span><span>Chile</span><span>Chamoy</span><span>Pickle</span></div>
+          <div class="fl" data-list="toppings" style="grid-template-rows:repeat(4, minmax(0, 1fr))"></div>
         </div>
       </div>
     </div>

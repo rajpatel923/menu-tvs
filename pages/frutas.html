@@ -1,6 +1,6 @@
-<!-- TV 1 · FRUTAS
-     How to edit: change any text or price between the tags and save.
-     Price columns are SM / MD / LG. Leave <span class="p"></span> empty for "no price". -->
+<!-- TV 1 · FRUTAS — layout only.
+     Names, prices and descriptions come from menu.json → "frutas".
+     Each data-item="..." below is filled from the item with that id. -->
 <div class="board tight ac-orange">
 
   <header class="top sm"><h1>FRUTAS</h1><div class="sub">Fresh Fruit</div></header>
@@ -10,42 +10,30 @@
     <div class="col">
       <div class="hd"><div class="hr"><h2>Fruit Cups</h2><span class="sz">SM</span><span class="sz">MD</span><span class="sz">LG</span></div><div class="hs">Vasos de Fruta</div></div>
       <div class="list">
-        <div><div class="ln"><span class="nm">Mix Fruit Cup</span><span class="p">4.59</span><span class="p">5.55</span><span class="p">6.99</span></div>
-          <div class="es">Vaso de Fruta Mixta</div>
-          <div class="ds">Watermelon, cantaloupe, pineapple, cucumber, apple, strawberry, banana &amp; grapes</div></div>
-        <div><div class="ln"><span class="nm">Copa de Todo</span><span class="p">4.99</span><span class="p">5.99</span><span class="p">6.99</span></div>
-          <div class="es">A Little of Everything</div>
-          <div class="ds">11 fruits: watermelon, pineapple, coconut, kiwi, strawberry, cherry &amp; more</div></div>
-        <div><div class="ln"><span class="nm">Tornado &amp; Rusas</span><span class="p">6.99</span><span class="p">7.99</span><span class="p">8.99</span></div>
-          <div class="es">Picadito con Jugo de Naranja</div>
-          <div class="ds">Watermelon, pineapple, cucumber &amp; coconut in orange juice</div></div>
+        <div data-item="mix-fruit-cup"></div>
+        <div data-item="copa-de-todo"></div>
+        <div data-item="tornado-rusas"></div>
       </div>
     </div>
 
     <div class="col">
       <div class="hd"><div class="hr"><h2>Con Crema &amp; More</h2><span class="sz">SM</span><span class="sz">MD</span><span class="sz">LG</span></div><div class="hs">Con Crema y Más</div></div>
       <div class="list">
-        <div><div class="ln"><span class="nm">Fresas con Crema</span><span class="p">6.99</span><span class="p">7.99</span><span class="p">8.99</span></div>
-          <div class="ds">Strawberries with homemade cream</div></div>
-        <div><div class="ln"><span class="nm">Bananas con Crema</span><span class="p">6.99</span><span class="p">7.99</span><span class="p">8.99</span></div>
-          <div class="ds">Bananas with homemade cream</div></div>
-        <div><div class="ln"><span class="nm">Escamocha</span><span class="p">6.99</span><span class="p">7.99</span><span class="p">8.99</span></div>
-          <div class="ds">Mixed fruit with yogurt, honey &amp; granola</div></div>
-        <div><div class="ln"><span class="nm">Bionico</span><span class="p"></span><span class="p">8.99</span><span class="p">9.99</span></div>
-          <div class="ds">Mixed fruit &amp; homemade cream, topped with nuts</div></div>
-        <div><div class="ln"><span class="nm">Lancha</span><span class="p">10.99</span></div>
-          <div class="ds">Fruit boat piled with 11 different fruits</div></div>
-        <div><div class="ln"><span class="nm">Banana Pudding</span><span class="p">7.99</span><span class="p">8.99</span><span class="p">9.99</span></div>
-          <div class="es">Pudín de Plátano</div></div>
+        <div data-item="fresas-con-crema"></div>
+        <div data-item="bananas-con-crema"></div>
+        <div data-item="escamocha"></div>
+        <div data-item="bionico"></div>
+        <div data-item="lancha"></div>
+        <div data-item="banana-pudding"></div>
       </div>
     </div>
 
     <div class="col">
       <div class="hd"><div class="hr"><h2>Single Fruit Cups</h2><span class="sz">SM</span><span class="sz">MD</span><span class="sz">LG</span></div><div class="hs">Vasos de Una Fruta</div></div>
       <div class="list">
-        <div class="ln top-align"><div class="nm stack"><span>Mango</span><span>Grape · Uva</span><span>Jícama</span><span>Papaya</span><span>Honeydew · Melón</span></div><span class="p">5.99</span><span class="p">6.99</span><span class="p">8.99</span></div>
+        <div data-item="single-fruit-a"></div>
         <div class="dash"></div>
-        <div class="ln top-align"><div class="nm stack"><span>Strawberry · Fresa</span><span>Peach · Durazno</span><span>Cherry · Cereza</span><span>Coconut · Coco</span><span>Kiwi</span></div><span class="p">5.99</span><span class="p">7.99</span><span class="p">9.99</span></div>
+        <div data-item="single-fruit-b"></div>
       </div>
     </div>
 
@@ -54,21 +42,9 @@
   <div style="display:flex;flex-direction:column;gap:10px">
     <div class="hd row"><h2>Party Trays</h2><div class="hs">Charolas para Fiestas</div></div>
     <div style="display:flex;justify-content:space-between;align-items:center;gap:40px">
-      <div style="display:flex;align-items:center;gap:22px">
-        <div><div class="nm" style="font-size:40px">Fruit Trays</div><div class="es">Charolas de Fruta</div></div>
-        <div class="pc"><div class="sz">32 OZ</div><div class="p">10.00</div></div>
-        <div class="pc"><div class="sz">48 OZ</div><div class="p">15.00</div></div>
-        <div class="pc"><div class="sz">80 OZ</div><div class="p">23.00</div></div>
-        <div class="pc"><div class="sz">160 OZ</div><div class="p">35.00</div></div>
-        <div class="pc"><div class="sz">320 OZ</div><div class="p">55.00</div></div>
-      </div>
-      <div style="display:flex;align-items:center;gap:22px">
-        <div><div class="nm" style="font-size:40px">Sandwich Tray</div><div class="es">Ham, Turkey OR Chicken</div><div class="es">Salad</div></div>
-        <div class="pc"><div class="sz">SM</div><div class="p">28.00</div></div>
-        <div class="pc"><div class="sz">MD</div><div class="p">38.00</div></div>
-        <div class="pc"><div class="sz">LG</div><div class="p">58.00</div></div>
-      </div>
-      <div><div class="nm" style="font-size:40px">Vegetable Tray</div><div class="es">Charola de Verduras</div></div>
+      <div data-item="fruit-trays" data-size="40"></div>
+      <div data-item="sandwich-tray" data-size="40"></div>
+      <div data-item="vegetable-tray" data-size="40"></div>
     </div>
   </div>
 

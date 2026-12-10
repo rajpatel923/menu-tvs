@@ -10,8 +10,7 @@
 <style>
   html, body { margin: 0; height: 100%; background: #000; overflow: hidden; cursor: none; }
   #stage { position: absolute; left: 50%; top: 50%; width: 1920px; height: 1080px; transform-origin: center center; }
-  #stage > .slide { position: absolute; inset: 0; animation: fadein .6s ease both; }
-  @keyframes fadein { from { opacity: 0; } to { opacity: 1; } }
+  #stage > .slide { position: absolute; inset: 0; }
   #msg { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; color: #888; font: 600 28px/1.4 system-ui, sans-serif; text-align: center; }
 </style>
 </head>
@@ -69,7 +68,91 @@
     const pages = {};
     await Promise.all(playlist.map(async name => { pages[name] = await getText('pages/' + name + '.html'); }));
     const css = await getText('css/menu.css');
-    return { config, playlist, seconds, pages, css, signature: configText + '\u0000' + css + '\u0000' + playlist.map(n => pages[n]).join('\u0000') };
+    const menuText = await getText('menu.json');
+    const menu = JSON.parse(menuText); // a typo here throws, so the TV keeps the last good menu
+    return { config, playlist, seconds, pages, css, menu, signature: configText + '\u0000' + menuText + '\u0000' + css + '\u0000' + playlist.map(n => pages[n]).join('\u0000') };
+  }
+
+  // ---- Fill a board from menu.json ----
+  // <div data-item="id">  → name, prices, Spanish line, description
+  // <div data-list="id">  → a list of flavors
+  // <b data-text="id">    → a single piece of text
+  function fillFromMenu(root, menu) {
+    const items = {}, lists = {}, texts = {};
+    for (const board of Object.values(menu)) {
+      Object.assign(items, board.items || {});
+      Object.assign(lists, board.lists || {});
+      Object.assign(texts, board.text || {});
+    }
+    const make = (tag, cls, text) => {
+      const e = document.createElement(tag);
+      if (cls) e.className = cls;
+      if (text != null) e.textContent = text;
+      return e;
+    };
+    const asList = v => v == null ? [] : (Array.isArray(v) ? v : [v]);
+    const missing = (host, id) => { host.replaceChildren(make('span', 'missing', 'menu.json has no "' + id + '"')); };
+
+    root.querySelectorAll('[data-item]').forEach(host => {
+      const id = host.dataset.item, it = items[id];
+      if (!it) return missing(host, id);
+      const size = host.dataset.size;
+      const prices = asList(it.prices);
+      host.replaceChildren();
+      host.classList.toggle('sold', !!it.soldOut);
+
+      if (it.sizes) {               // party trays: label above each price
+        host.classList.add('tray');
+        const label = make('div');
+        const nm = make('div', 'nm', it.name); if (size) nm.style.fontSize = size + 'px';
+        label.append(nm, ...asList(it.es).map(t => make('div', 'es', t)));
+        host.append(label);
+        if (it.soldOut) host.append(make('span', 'p out', 'SOLD OUT'));
+        else it.sizes.forEach((sz, i) => {
+          const pc = make('div', 'pc');
+          pc.append(make('div', 'sz', sz), make('div', 'p', prices[i] || ''));
+          host.append(pc);
+        });
+        return;
+      }
+
+      const ln = make('div', 'ln');
+      let nm;
+      if (it.names) {               // several names sharing one price row
+        ln.classList.add('top-align');
+        nm = make('div', 'nm stack');
+        it.names.forEach(n => nm.append(make('span', null, n)));
+      } else {
+        nm = make('span', 'nm', it.name || '');
+      }
+      if (size) nm.style.fontSize = size + 'px';
+      ln.append(nm);
+      if (it.soldOut) ln.append(make('span', 'p out', 'SOLD OUT'));
+      else prices.forEach(pr => ln.append(make('span', 'p', pr)));
+      host.append(ln);
+      asList(it.es).forEach(t => host.append(make('div', 'es', t)));
+      asList(it.desc).forEach(t => host.append(make('div', 'ds', t)));
+    });
+
+    root.querySelectorAll('[data-list]').forEach(host => {
+      const id = host.dataset.list, list = lists[id];
+      if (!list) return missing(host, id);
+      const size = host.dataset.size;
+      host.replaceChildren(...list.map(f => {
+        if (typeof f === 'string') return make('span', null, f);
+        const d = make('div');                       // { "name": ..., "es": ... }
+        const nm = make('div', 'nm', f.name); if (size) nm.style.fontSize = size + 'px';
+        d.append(nm);
+        if (f.es) d.append(make('div', 'es', f.es));
+        return d;
+      }));
+    });
+
+    root.querySelectorAll('[data-text]').forEach(host => {
+      const id = host.dataset.text;
+      if (texts[id] == null) return missing(host, id);
+      host.textContent = texts[id];
+    });
   }
 
   // ---- Drawing ----
@@ -78,9 +161,9 @@
     const el = document.createElement('div');
     el.className = 'slide';
     el.innerHTML = state.pages[name] || '';
+    fillFromMenu(el, state.menu || {});
     stage.appendChild(el);
-    const old = [...stage.children].filter(c => c !== el);
-    setTimeout(() => old.forEach(o => o.remove()), 700);
+    [...stage.children].forEach(c => { if (c !== el) c.remove(); });
   }
 
   function apply(data) {

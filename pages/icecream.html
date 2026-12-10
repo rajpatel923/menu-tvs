@@ -1,6 +1,5 @@
-<!-- TV 4 · ICE CREAM, SHAKES & FREEZES
-     How to edit: change any text or price between the tags and save.
-     Price columns are SM / MD / LG. -->
+<!-- TV 4 · ICE CREAM, SHAKES & FREEZES — layout only.
+     Names, prices and flavor lists come from menu.json → "icecream". -->
 <div class="board ac-pink">
 
   <header class="top"><h1>ICE CREAM</h1><div class="sub">Nieve · Malteadas · Frappés</div></header>
@@ -9,40 +8,38 @@
 
     <div class="col" style="gap:16px">
       <div class="hd"><div class="hr"><h2>Milkshakes</h2><span class="sz">SM</span><span class="sz">MD</span><span class="sz">LG</span></div><div class="hs">Malteadas</div></div>
-      <div><div class="ln"><span class="nm">Milkshake</span><span class="p">4.99</span><span class="p">5.99</span><span class="p">6.99</span></div><div class="es">Malteada</div></div>
+      <div data-item="milkshake"></div>
       <div class="fg" style="flex:1">
         <div class="gl">Flavors · Sabores</div>
-        <div class="fl two" style="grid-template-rows:repeat(11, minmax(0, 1fr))">
-          <span>Banana</span><span>Banana Nut</span><span>Black Cherry</span><span>Blueberry</span><span>Butter Pecan</span><span>Cantaloupe</span><span>Cherry Vanilla</span><span>Chocolate</span><span>Chocolate Chip</span><span>Coconut</span><span>Cookie Dough</span><span>Cookies &amp; Cream</span><span>Crunch</span><span>Dr Pepper</span><span>Mango</span><span>Mint</span><span>Peanut Butter</span><span>Piña Colada</span><span>Pistachio</span><span>Praline</span><span>Strawberry</span><span>Strawberry Shortcake</span>
-        </div>
+        <div class="fl two" data-list="shake-flavors" style="grid-template-rows:repeat(11, minmax(0, 1fr))"></div>
       </div>
-      <div><div class="ln"><span class="nm" style="font-size:40px">Add Protein</span><span class="p">+$1</span></div><div class="es">Agrega Proteína</div></div>
+      <div data-item="add-protein" data-size="40"></div>
     </div>
 
     <div class="col" style="gap:16px">
       <div class="hd"><div class="hr"><h2>Freezes</h2><span class="sz">SM</span><span class="sz">MD</span><span class="sz">LG</span></div><div class="hs">Frappés</div></div>
-      <div><div class="ln"><span class="nm">Special Freeze</span><span class="p">5.99</span><span class="p">6.99</span><span class="p">7.99</span></div><div class="es">Frappé Especial</div></div>
+      <div data-item="special-freeze"></div>
       <div class="fg" style="flex:2">
-        <div class="fl two" style="grid-template-rows:repeat(2, minmax(0, 1fr))"><span>Cappuccino</span><span>Piña Colada</span><span>Strawberry Daiquiri</span><span>Strawberry Margarita</span></div>
+        <div class="fl two" data-list="special-freeze-flavors" style="grid-template-rows:repeat(2, minmax(0, 1fr))"></div>
       </div>
       <div class="dash"></div>
-      <div><div class="ln"><span class="nm">Fruity Freeze</span><span class="p">4.99</span><span class="p">5.99</span><span class="p">6.99</span></div><div class="es">Frappé de Fruta</div></div>
+      <div data-item="fruity-freeze"></div>
       <div class="fg" style="flex:5">
-        <div class="fl two" style="grid-template-rows:repeat(5, minmax(0, 1fr))"><span>Watermelon</span><span>Pineapple</span><span>Cantaloupe</span><span>Grape</span><span>Apple</span><span>Banana</span><span>Cherry</span><span>Kiwi</span><span>Strawberry</span><span>Orange</span></div>
+        <div class="fl two" data-list="fruity-freeze-flavors" style="grid-template-rows:repeat(5, minmax(0, 1fr))"></div>
       </div>
     </div>
 
     <div class="col" style="gap:16px">
       <div class="hd"><div class="hr"><h2>Ice Cream Treats</h2><span class="sz">SM</span><span class="sz">MD</span><span class="sz">LG</span></div><div class="hs">Postres de Nieve</div></div>
       <div class="list">
-        <div><div class="ln"><span class="nm">Ice Cream</span><span class="p">3.99</span><span class="p">4.99</span><span class="p">5.99</span></div><div class="es">Nieve</div></div>
-        <div><div class="ln"><span class="nm">Sundae</span><span class="p">4.99</span><span class="p">5.99</span><span class="p">6.99</span></div><div class="es">Copa de Nieve</div></div>
-        <div><div class="ln"><span class="nm">Fruity Sundae</span><span class="p">4.99</span><span class="p">5.99</span><span class="p">6.99</span></div><div class="es">Copa de Nieve con Fruta</div></div>
-        <div><div class="ln"><span class="nm">Banana Split</span><span class="p">6.99</span><span class="p">7.99</span><span class="p">8.99</span></div><div class="es">Split de Plátano</div></div>
-        <div><div class="ln"><span class="nm">Float</span><span class="p">6.99</span><span class="p">7.99</span><span class="p">8.99</span></div><div class="es">Refresco con Nieve</div></div>
-        <div><div class="ln"><span class="nm">Vanilla Wafer</span><span class="p">6.99</span><span class="p">7.99</span><span class="p">8.99</span></div><div class="es">Galleta de Vainilla</div></div>
-        <div><div class="ln"><span class="nm">Monkey Mocha</span><span class="p">6.99</span><span class="p">7.99</span><span class="p">8.99</span></div></div>
-        <div><div class="ln"><span class="nm">Waffle Sundae</span><span class="p">7.99</span></div><div class="es">Waffle con Nieve</div></div>
+        <div data-item="ice-cream"></div>
+        <div data-item="sundae"></div>
+        <div data-item="fruity-sundae"></div>
+        <div data-item="banana-split"></div>
+        <div data-item="float"></div>
+        <div data-item="vanilla-wafer"></div>
+        <div data-item="monkey-mocha"></div>
+        <div data-item="waffle-sundae"></div>
       </div>
     </div>
 
