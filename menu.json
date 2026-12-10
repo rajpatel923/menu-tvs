@@ -42,7 +42,7 @@
 
       "pickle":             { "name": "Pickle", "prices": ["1.99"], "es": "Pepinillo" },
       "chamoy-pickle":      { "name": "Chamoy Pickle", "prices": ["2.99"], "es": "Pepinillo con Chamoy" },
-      "chamoy-pickle-2":    { "name": "Chamoy Pickle", "prices": ["3.99"], "es": "Sour Pepinillo" },
+      "chamoy-pickle-2":    { "name": "Sour Pickle", "prices": ["3.99"], "es": "Sour Pepinillo" },
       "cucumber-pickle-juice": { "name": "Cucumber w/ Pickle Juice", "prices": ["5.99"], "es": "Jugo de Pepinillo" }
     },
     "text": {
