@@ -20,13 +20,14 @@
 
 <script>
 /*
-  Menu TV player.
+  Menu TV player (auto-updating).
   Open  tv.html?screen=1  (1 to 5) on each TV.
   Which pages each screen shows is set in screens.json.
   Preview a single page with  tv.html?page=frutas&theme=dark
   The player checks for changes every few seconds and updates by itself.
 */
 (function () {
+  const myCode = document.currentScript.textContent;
   const qs = new URLSearchParams(location.search);
   const screenId = qs.get('screen') || '1';
   const previewPage = qs.get('page');
@@ -184,8 +185,19 @@
     }
   }
 
+  // If tv.html itself was updated, restart into the new version (skipping the browser cache).
+  async function checkPlayer() {
+    const t = await getText(location.pathname.split('/').pop() || 'tv.html');
+    if (!t.includes(myCode)) {
+      const q = new URLSearchParams(location.search);
+      q.set('v', Date.now());
+      location.replace(location.pathname + '?' + q.toString());
+    }
+  }
+
   async function refresh(first) {
     try {
+      await checkPlayer();
       const data = await loadEverything();
       if (data.signature !== state.signature) {
         apply(data);
