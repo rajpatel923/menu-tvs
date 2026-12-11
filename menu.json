@@ -2,14 +2,14 @@
   "frutas": {
     "items": {
       "mix-fruit-cup":     { "name": "Mix Fruit Cup", "prices": ["4.59", "5.55", "6.99"], "es": "Vaso de Fruta Mixta", "desc": "Watermelon, cantaloupe, pineapple, cucumber, apple, strawberry, banana & grapes" },
-      "copa-de-todo":      { "name": "Copa de Todo", "prices": ["4.99", "5.99", "6.99"], "es": "A Little of Everything", "desc": "11 fruits: watermelon, pineapple, coconut, kiwi, strawberry, cherry & more" },
+      "copa-de-todo":      { "name": "Copa de Todo", "prices": ["4.99", "5.99", "6.99"], "es": "A Little of Everything", "desc": "Watermelon, pineapple, coconut, kiwi, strawberry, cherry & more" },
       "tornado-rusas":     { "name": "Tornado & Rusas", "prices": ["6.99", "7.99", "8.99"], "es": "Picadito con Jugo de Naranja", "desc": "Watermelon, pineapple, cucumber & coconut in orange juice" },
 
       "fresas-con-crema":  { "name": "Fresas con Crema", "prices": ["6.99", "7.99", "8.99"], "desc": "Strawberries with homemade cream" },
       "bananas-con-crema": { "name": "Bananas con Crema", "prices": ["6.99", "7.99", "8.99"], "desc": "Bananas with homemade cream" },
       "escamocha":         { "name": "Escamocha", "prices": ["6.99", "7.99", "8.99"], "desc": "Mixed fruit with yogurt, honey & granola" },
       "bionico":           { "name": "Bionico", "prices": ["", "8.99", "9.99"], "desc": "Mixed fruit & homemade cream, topped with nuts" },
-      "lancha":            { "name": "Lancha", "prices": ["10.99"], "desc": "Fruit boat piled with 11 different fruits" },
+      "lancha":            { "name": "Lancha", "prices": ["10.99"], "desc": "A whole fruit boat, piled high with fresh-cut fruit" },
       "banana-pudding":    { "name": "Banana Pudding", "prices": ["7.99", "8.99", "9.99"], "es": "Pudín de Plátano" },
 
       "single-fruit-a":    { "names": ["Mango", "Grape · Uva", "Jícama", "Papaya", "Honeydew · Melón"], "prices": ["5.99", "6.99", "8.99"] },

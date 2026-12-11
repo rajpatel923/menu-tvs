@@ -120,3 +120,21 @@
 
 /* An id in a page that menu.json doesn't have. Shows up so you notice it on the laptop preview. */
 .missing { color: #fff; background: #d00; font: 700 24px/1.4 system-ui, sans-serif; padding: 2px 8px; border-radius: 4px; }
+
+/* Column header with the title on its own line and SM/MD/LG beside the subtitle */
+.hd > h2 { white-space: nowrap; }
+.hd .hr .hs { flex: 1; }
+
+/* Lists that stack from the top instead of spreading out */
+.list.packed { justify-content: flex-start; }
+
+/* Bigger Party Trays strip (Frutas) */
+.trays-lg .hd h2 { font-size: 50px; }
+.trays-lg .hs { font-size: 30px; }
+.trays-lg .nm, .trays-lg .es { white-space: nowrap; }
+.trays-lg .es { font-size: 28px; }
+.trays-lg .sz { font-size: 28px; }
+.trays-lg .p { font-size: 50px; }
+.trays-lg .pc .p { margin-top: 8px; }
+.trays-lg .tray { gap: 22px; }
+.stack.nowrap span { white-space: nowrap; }
