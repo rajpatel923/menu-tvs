@@ -135,12 +135,27 @@
       asList(it.desc).forEach(t => host.append(make('div', 'ds', t)));
     });
 
+    const flavorColors = {
+      'Banana':'#D97706','Blueberry':'#4F46E5','Blue Coconut':'#0EA5E9',
+      'Cherry':'#B91C1C','Wild Cherry':'#881337','Grape':'#9333EA',
+      'Green Apple':'#16A34A','Mango':'#F97316','Sour Lemon':'#CA8A04',
+      'Lime Green':'#65A30D','Pink Lemonade':'#EC4899','Orange':'#EA580C',
+      'Piña Colada':'#FBBF24','Pineapple':'#EAB308','Strawberry':'#DC2626',
+      'Watermelon':'#F43F5E','Bahama Mama':'#FB923C','Blue Raspberry':'#2563EB',
+      'Blue Bubblegum':'#38BDF8','Pink Bubblegum':'#F472B6','Cotton Candy':'#C084FC',
+      'Tiger Blood':'#EF4444','Tutti Frutti':'#D946EF',
+    };
+
     root.querySelectorAll('[data-list]').forEach(host => {
       const id = host.dataset.list, list = lists[id];
       if (!list) return missing(host, id);
       const size = host.dataset.size;
       host.replaceChildren(...list.map(f => {
-        if (typeof f === 'string') return make('span', null, f);
+        if (typeof f === 'string') {
+          const e = make('span', null, f);
+          if (flavorColors[f] && document.body.dataset.flavorColors === 'on') e.style.color = flavorColors[f];
+          return e;
+        }
         const d = make('div');                       // { "name": ..., "es": ... }
         const nm = make('div', 'nm', f.name); if (size) nm.style.fontSize = size + 'px';
         d.append(nm);
@@ -172,6 +187,7 @@
     if (cssChanged) { location.reload(); return; }
     state = { ...state, ...data };
     document.body.dataset.theme = data.config.theme || 'white';
+    document.body.dataset.flavorColors = data.config.flavorColors !== false ? 'on' : 'off';
     msg.textContent = '';
     clearInterval(state.timer);
     state.index = Math.min(state.index, data.playlist.length - 1);
