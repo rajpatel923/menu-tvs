@@ -136,14 +136,14 @@
     });
 
     const flavorColors = {
-      'Banana':'#D97706','Blueberry':'#4F46E5','Blue Coconut':'#0EA5E9',
+      'Banana':'#FBBF24','Blueberry':'#2563EB','Blue Coconut':'#2563EB',
       'Cherry':'#B91C1C','Wild Cherry':'#881337','Grape':'#9333EA',
-      'Green Apple':'#16A34A','Mango':'#F97316','Sour Lemon':'#CA8A04',
+      'Green Apple':'#16A34A','Mango':'#FBBF24','Sour Lemon':'#FBBF24',
       'Lime Green':'#65A30D','Pink Lemonade':'#EC4899','Orange':'#EA580C',
-      'Piña Colada':'#FBBF24','Pineapple':'#EAB308','Strawberry':'#DC2626',
-      'Watermelon':'#F43F5E','Bahama Mama':'#FB923C','Blue Raspberry':'#2563EB',
-      'Blue Bubblegum':'#38BDF8','Pink Bubblegum':'#F472B6','Cotton Candy':'#C084FC',
-      'Tiger Blood':'#EF4444','Tutti Frutti':'#D946EF',
+      'Piña Colada':'#FBBF24','Pineapple':'#FBBF24','Strawberry':'#DC2626',
+      'Watermelon':'#DC2626','Bahama Mama':'#FB923C','Blue Raspberry':'#2563EB',
+      'Blue Bubblegum':'#38BDF8','Pink Bubblegum':'#F472B6','Cotton Candy':'#38BDF8',
+      'Tiger Blood':'#B91C1C','Tutti Frutti':'#D946EF', 'Leche Canela': "#F43F5E", 'Chamoyada': '#881337', 'Pickle Juice': '#65A30D', 'Margarita': '#65A30D', 'Diablito · SLCH': '#CA8A04', 'Tamarindo': '#CA8A04', 'Root Beer': '#895129', 'Rainbow':'rainbow'
     };
 
     root.querySelectorAll('[data-list]').forEach(host => {
@@ -153,7 +153,15 @@
       host.replaceChildren(...list.map(f => {
         if (typeof f === 'string') {
           const e = make('span', null, f);
-          if (flavorColors[f] && document.body.dataset.flavorColors === 'on') e.style.color = flavorColors[f];
+          if (flavorColors[f] && document.body.dataset.flavorColors === 'on') {
+            if (flavorColors[f] === 'rainbow') {
+              const rc = ['#EF4444','#F97316','#EAB308','#22C55E','#3B82F6','#6366F1','#A855F7'];
+              e.textContent = '';
+              [...f].forEach((ch, i) => { const s = make('span', null, ch); s.style.color = rc[i % rc.length]; e.appendChild(s); });
+            } else {
+              e.style.color = flavorColors[f];
+            }
+          }
           return e;
         }
         const d = make('div');                       // { "name": ..., "es": ... }
