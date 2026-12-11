@@ -5,11 +5,11 @@
 
   <header class="top sm"><h1>FRUTAS</h1><div class="sub">Fresh Fruit</div></header>
 
-  <div style="display:grid;grid-template-columns:1fr 1.1fr 1fr;gap:48px">
+  <div style="flex:1;min-height:0;display:grid;grid-template-columns:1fr 1.1fr 1fr;gap:48px">
 
     <div class="col">
       <div class="hd"><h2>Fruit Cups</h2><div class="hr"><div class="hs">Vasos de Fruta</div><span class="sz">SM</span><span class="sz">MD</span><span class="sz">LG</span></div></div>
-      <div class="list packed" style="gap:14px">
+      <div class="list packed" style="gap:30px">
         <div data-item="mix-fruit-cup"></div>
         <div data-item="copa-de-todo"></div>
         <div data-item="tornado-rusas"></div>
@@ -24,6 +24,7 @@
         <div data-item="escamocha"></div>
         <div data-item="bionico"></div>
         <div data-item="lancha"></div>
+        <div data-item="banana-pudding"></div>
       </div>
     </div>
 
@@ -38,11 +39,13 @@
 
   </div>
 
-  <div class="trays-lg">
-    <div class="hd trays-title"><h2>Party Trays</h2><div class="hs">Charolas para Fiestas</div></div>
-    <div data-item="fruit-trays" data-size="50"></div>
-    <div data-item="vegetable-tray" data-size="50"></div>
-    <div data-item="sandwich-tray" data-size="50"></div>
+  <div class="trays-lg" style="display:flex;flex-direction:column;gap:20px;padding-bottom:6px">
+    <div class="hd row"><h2>Party Trays</h2><div class="hs">Charolas para Fiestas</div></div>
+    <div style="display:flex;justify-content:space-between;align-items:center;gap:40px">
+      <div data-item="fruit-trays" data-size="44"></div>
+      <div data-item="sandwich-tray" data-size="44"></div>
+      <div data-item="vegetable-tray" data-size="44"></div>
+    </div>
   </div>
 
 </div>
