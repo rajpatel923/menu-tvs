@@ -128,13 +128,22 @@
 /* Lists that stack from the top instead of spreading out */
 .list.packed { justify-content: flex-start; }
 
-/* Bigger Party Trays strip (Frutas) */
-.trays-lg .hd h2 { font-size: 50px; }
+/* Bigger Party Trays strip (Frutas): title + vegetable tray on the left, fruit + sandwich trays on the right */
+.trays-lg {
+  flex: 1; min-height: 0;
+  display: grid; grid-template-columns: auto 1fr; grid-template-rows: auto auto;
+  align-content: space-evenly; column-gap: 72px; row-gap: 14px;
+  border-top: 3px solid var(--rule); padding-top: 12px;
+}
+.trays-lg .trays-title { border: 0; padding: 0; }
+.trays-lg .hd h2 { font-size: 54px; }
 .trays-lg .hs { font-size: 30px; }
 .trays-lg .nm, .trays-lg .es { white-space: nowrap; }
 .trays-lg .es { font-size: 28px; }
 .trays-lg .sz { font-size: 28px; }
-.trays-lg .p { font-size: 50px; }
-.trays-lg .pc .p { margin-top: 8px; }
-.trays-lg .tray { gap: 22px; }
+.trays-lg .p { font-size: 56px; }
+.trays-lg .pc { min-width: 118px; }
+.trays-lg .pc .p { margin-top: 6px; }
+.trays-lg .tray { gap: 26px; }
+.trays-lg .tray > div:first-child { min-width: 330px; }
 .stack.nowrap span { white-space: nowrap; }

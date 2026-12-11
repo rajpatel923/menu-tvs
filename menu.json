@@ -10,7 +10,6 @@
       "escamocha":         { "name": "Escamocha", "prices": ["6.99", "7.99", "8.99"], "desc": "Mixed fruit with yogurt, honey & granola" },
       "bionico":           { "name": "Bionico", "prices": ["", "8.99", "9.99"], "desc": "Mixed fruit & homemade cream, topped with nuts" },
       "lancha":            { "name": "Lancha", "prices": ["10.99"], "desc": "A whole fruit boat, piled high with fresh-cut fruit" },
-      "banana-pudding":    { "name": "Banana Pudding", "prices": ["7.99", "8.99", "9.99"], "es": "Pudín de Plátano" },
 
       "single-fruit-a":    { "names": ["Mango", "Grape · Uva", "Jícama", "Papaya", "Honeydew · Melón"], "prices": ["5.99", "6.99", "8.99"] },
       "single-fruit-b":    { "names": ["Strawberry · Fresa", "Peach · Durazno", "Cherry · Cereza", "Coconut · Coco", "Kiwi"], "prices": ["5.99", "7.99", "9.99"] },
@@ -82,6 +81,7 @@
       "banana-split":   { "name": "Banana Split", "prices": ["6.99", "7.99", "8.99"], "es": "Split de Plátano" },
       "float":          { "name": "Float", "prices": ["6.99", "7.99", "8.99"], "es": "Refresco con Nieve" },
       "vanilla-wafer":  { "name": "Vanilla Wafer", "prices": ["6.99", "7.99", "8.99"], "es": "Galleta de Vainilla" },
+      "banana-pudding": { "name": "Banana Pudding", "prices": ["7.99", "8.99", "9.99"], "es": "Pudín de Plátano" },
       "monkey-mocha":   { "name": "Monkey Mocha", "prices": ["6.99", "7.99", "8.99"] },
       "waffle-sundae":  { "name": "Waffle Sundae", "prices": ["7.99"], "es": "Waffle con Nieve" }
     },
