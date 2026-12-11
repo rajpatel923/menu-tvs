@@ -24,8 +24,8 @@
   </div>
 
   <div style="flex:1;min-height:0;display:flex;flex-direction:column;gap:14px">
-    <div class="hd row"><h2>Raspa Flavors</h2><div class="hs">Sabores</div></div>
-    <div style="flex:1;min-height:0;display:grid;grid-template-columns:2fr 1fr 2fr 1fr;gap:40px">
+    <div class="hd row"><h2>Snow Cone Flavors</h2><div class="hs">Sabores</div></div>
+    <div style="flex:1;min-height:0;display:grid;grid-template-columns:2fr 1fr max-content 1fr;gap:40px">
       <div class="fg">
         <div class="gl">Fruit · Fruta</div>
         <div class="fl" data-list="fruit-flavors" style="grid-template-rows:repeat(8, minmax(0, 1fr))"></div>
@@ -36,9 +36,9 @@
       </div>
       <div class="fg">
         <div class="gl">Candy &amp; Classics · Dulces</div>
-        <div class="fl" data-list="candy-flavors" style="grid-template-rows:repeat(6, minmax(0, 1fr))"></div>
+        <div class="fl" data-list="candy-flavors" style="grid-template-rows:repeat(8, minmax(0, 1fr)); grid-auto-columns: max-content"></div>
       </div>
-      <div class="fg" style="gap:18px">
+      <div class="fg" style="gap:12px">
         <div class="fg" style="flex:1">
           <div class="gl">Sugar-Free · Sin Azúcar</div>
           <div class="fl" data-list="sugar-free" style="grid-template-rows:repeat(3, minmax(0, 1fr))"></div>
