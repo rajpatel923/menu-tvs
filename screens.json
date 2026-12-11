@@ -1,6 +1,6 @@
 {
   "theme": "white",
-  "flavorColors": false,
+  "flavorColors": true,
   "checkEverySeconds": 30,
   "screens": {
     "1": { "name": "Top left",      "show": ["frutas"] },
