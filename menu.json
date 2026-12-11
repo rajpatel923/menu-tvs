@@ -53,7 +53,7 @@
   "raspas": {
     "items": {
       "raspa":            { "name": "Raspa", "prices": ["3.99", "4.59", "4.99"], "es": "Snow Cone" },
-      "raspa-with-extra": { "name": "Raspa with Ice Cream / Cream / Pickle Deli", "prices": ["5.99"], "es": "Raspa con Nieve / Crema / Pickle Deli" },
+      "raspa-with-extra": { "name": "With Ice Cream / Pickle Deli", "prices": ["4.59", "4.99", "5.99"], "es": "Raspa con Nieve / Crema / Pickle Deli" },
       "agua-fresca":      { "name": "Agua Fresca", "prices": ["2.99", "3.99", "4.99"] }
     },
     "lists": {
@@ -63,7 +63,7 @@
       ],
       "fruit-flavors": ["Banana", "Blueberry", "Blue Coconut", "Cherry", "Wild Cherry", "Grape", "Green Apple", "Lemon", "Lime", "Mango", "Orange", "Piña Colada", "Pineapple", "Pink Lemonade", "Strawberry", "Watermelon"],
       "mexican-flavors": ["Angelito", "Chamoy", "Chamoyada", "Diablito", "Leche Canela", "Margarita", "Pickle", "Tamarindo"],
-      "candy-flavors": ["Bahama Mama", "Blue Raspberry", "Blue Bubblegum", "Pink Bubblegum", "Candy Apple", "Cotton Candy", "Rainbow", "Root Beer", "Tiger Blood", "Tutti Frutti", "Zephyr"],
+      "candy-flavors": ["Bahama Mama", "Blue Raspberry", "Blue Bubblegum", "Pink Bubblegum", "Candy Apple", "Cotton Candy", "Rainbow", "Root Beer", "Tiger Blood", "Tutti Frutti"],
       "sugar-free": ["Cherry", "Strawberry", "Blue Coconut"],
       "toppings": ["Salt · Sal", "Chile", "Chamoy", "Pickle"]
     }
