@@ -61,8 +61,8 @@
         { "name": "Sandía", "es": "Watermelon" }, { "name": "Melón", "es": "Cantaloupe" }, { "name": "Piña", "es": "Pineapple" },
         { "name": "Fresa", "es": "Strawberry" }, { "name": "Limonada", "es": "Lemonade" }, { "name": "Pepino", "es": "Cucumber" }
       ],
-      "fruit-flavors": ["Banana", "Blueberry", "Blue Coconut", "Cherry", "Wild Cherry", "Grape", "Green Apple", "Lemon", "Lime", "Mango", "Orange", "Piña Colada", "Pineapple", "Pink Lemonade", "Strawberry", "Watermelon"],
-      "mexican-flavors": ["Angelito", "Chamoy", "Chamoyada", "Diablito", "Leche Canela", "Margarita", "Pickle", "Tamarindo"],
+      "fruit-flavors": ["Banana", "Blueberry", "Blue Coconut", "Cherry", "Wild Cherry", "Grape", "Green Apple","Mango", "Sour Lemon", "Lime Green", "Pink Lemonade", "Orange", "Piña Colada", "Pineapple",  "Strawberry", "Watermelon"],
+      "mexican-flavors": ["Angelito","Diablito", "Chamoy", "Chamoyada", "Leche Canela", "Margarita", "Pickle", "Tamarindo"],
       "candy-flavors": ["Bahama Mama", "Blue Raspberry", "Blue Bubblegum", "Pink Bubblegum", "Candy Apple", "Cotton Candy", "Rainbow", "Root Beer", "Tiger Blood", "Tutti Frutti"],
       "sugar-free": ["Cherry", "Strawberry", "Blue Coconut"],
       "toppings": ["Salt · Sal", "Chile", "Chamoy", "Pickle"]
