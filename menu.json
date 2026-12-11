@@ -65,7 +65,7 @@
       "mexican-flavors": ["Angelito · SL ","Diablito · SLCH", "Chamoyada", "Leche Canela", "Margarita", "Pickle Juice", "Tamarindo", "Tutti Frutti"],
       "candy-flavors": ["Tiger Blood", "Bahama Mama", "Blue Raspberry", "Blue Bubblegum", "Pink Bubblegum", "Cotton Candy", "Rainbow", "Root Beer"],
       "sugar-free": ["Cherry", "Strawberry", "Blue Coconut"],
-      "toppings": ["Salt · Sal", "Lime", "Chile", "Chamoy"]
+      "toppings": ["Salt", "Lime", "Chile", "Chamoy"]
     }
   },
 
