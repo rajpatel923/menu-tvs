@@ -138,3 +138,6 @@
 .trays-lg .pc .p { margin-top: 8px; }
 .trays-lg .tray { gap: 22px; }
 .stack.nowrap span { white-space: nowrap; }
+
+/* Slightly larger descriptions on the Frutas board for TV readability */
+.board.tight.ac-orange .ds { font-size: 26px; }
