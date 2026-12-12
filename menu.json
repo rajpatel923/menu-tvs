@@ -47,7 +47,7 @@
 
       "maranada":    { "name": "Maranada", "prices": [""], "desc": "Corn · Mayo · Nacho Cheese · White Cheese · Valentina" },
       "chilindrinas":{ "name": "Chilindrinas", "prices": [""], "desc": "Cueritos · Cabbage · Tomato · Avocado · Pickle · Onion · Cilantro · Valentina · Crema" },
-      "tostilocos":  { "name": "Tostitos Locos", "prices": [""], "desc": ["Corn · Mayo · Nacho Cheese · White Cheese · Valentina || Cueritos · Onion Cabbage · Tomato · Avocado · Pickle · Cilantro · Crema · Valentina"] },
+      "tostilocos":  { "name": "Tostitos Locos", "prices": [""], "desc": ["Corn · Mayo · Nacho Cheese · White Cheese · Valentina || Cueritos · Onion Cabbage · Tomato · Avocado · Pickle Cilantro · Crema · Valentina"] },
       "tosticeviche":{ "name": "Tosticeviche", "prices": [""], "desc": "Shrimp · Onion · Lime · Cucumber · Chile · Tomato · Cilantro · Clamato Juice" }
     }
   },
