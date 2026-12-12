@@ -31,7 +31,7 @@
       "krazy-pickle":       { "name": "Krazy Pickle", "prices": [""] },
 
       "corn-cup":           { "name": "Corn Cup", "prices": ["4.99", "5.99", "6.99"], "desc": "Corn, mayo, cheese, lime, chile & lemon pepper" },
-      "shrimp-cocktail":    { "name": "Shrimp Cocktail", "prices": ["10.00", "11.00", "12.00"], "desc": "Shrimp, tomato, cilantro, onion, avocado, chile & homemade sauce" },
+      "shrimp-cocktail":    { "name": "Shrimp Cocktail", "prices": ["9.99", "10.99", "11.99"], "desc": "Shrimp, tomato, cilantro, onion, avocado, chile & homemade sauce" },
       "nachos":             { "name": "Nachos", "prices": ["5.99"] },
       "hot-cheetos":        { "name": "Hot Cheetos & Cheese", "prices": ["5.99"] },
 
@@ -42,11 +42,11 @@
       "pickle":             { "name": "Dill Pickle", "prices": ["1.99"] },
       "chamoy-pickle":      { "name": "Chamoy Pickle", "prices": ["2.99"] },
       "chamoy-pickle-2":    { "name": "Sour Pickle", "prices": ["3.99"] },
-      "cucumber-pickle-juice": { "name": "Cucumber Pickle Juice", "prices": ["5.99"] },
+      "cucumber-pickle-juice": { "name": "Cucumber w/ Pickle Juice", "prices": ["5.99"] },
 
-      "maranada":    { "name": "Maranada", "prices": [""], "desc": "Corn · Mayo · Yellow Cheese · White Cheese · Valentina Hot Sauce" },
+      "maranada":    { "name": "Maranada", "prices": [""], "desc": "Corn · Mayo · Nacho Cheese · White Cheese · Valentina" },
       "chilindrinas":{ "name": "Chilindrinas", "prices": [""], "desc": "Cueritos · Cabbage · Tomato · Avocado · Pickle · Onion · Cilantro · Valentina · Crema" },
-      "tostilocos":  { "name": "Tostitos Locos", "prices": [""], "desc": ["Big Bag Only", "Cabbage · Tomatoes · Cucumbers · Onions · Avocado · Lime · Valentina · Cueritos · Cilantro · Mayo · Nacho Cheese · Corn"] },
+      "tostilocos":  { "name": "Tostitos Locos", "prices": [""], "desc": ["Corn · Mayo · Nacho Cheese · White Cheese · Valentina || Cueritos · Cabbage · Tomato · Avocado · Pickle · Onion · Cilantro · Crema"] },
       "tosticeviche":{ "name": "Tosticeviche", "prices": [""], "desc": "Shrimp · Red Onion · Lime · Cucumber · Chile · Tomato · Cilantro · Clamato Juice" }
     }
   },
