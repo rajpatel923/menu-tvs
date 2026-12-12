@@ -30,15 +30,15 @@
       "krazy-cucumber":     { "name": "Krazy Cucumber" },
       "krazy-pickle":       { "name": "Krazy Pickle" },
 
-      "corn-cup":           { "name": "Corn Cup", "prices": ["4.99", "5.99", "6.99"], "desc": "Corn, mayo, cheese, lime, chile & lemon pepper" },
-      "shrimp-cocktail":    { "name": "Shrimp Cocktail", "prices": ["9.99", "10.99", "11.99"], "desc": "Shrimp, tomato, cilantro, onion, avocado, chile & homemade sauce" },
+      "corn-cup":           { "name": "Corn Cup", "prices": ["4.99", "5.99", "6.99"], "desc": "Corn · Mayo · Cheese · Chile · Lemon Pepper" },
+      "shrimp-cocktail":    { "name": "Shrimp Cocktail", "prices": ["9.99", "10.99", "11.99"], "desc": "Shrimp · Tomato · Cilantro · Onion · Avocado · Chile · Homemade Sauce" },
       "nachos":             { "name": "Nachos", "prices": ["5.99"] },
       "hot-cheetos":        { "name": "Hot Cheetos & Cheese", "prices": ["5.99"] },
 
-      "sandwich":           { "name": "Sandwich", "prices": ["5.55", "6.99"], "desc": ["Chicken Salad / Ham / Grilled Chicken / Turkey", "Croissants / White / Wheat / French", "Lettuce, Tomatoes, Avocado, Cheese, Mayo, Pickle"] },
+      "sandwich":           { "name": "Sandwich", "prices": ["5.55", "6.99"], "desc": ["Chicken Salad / Ham / Grilled Chicken / Turkey", "Croissants / White / Wheat / French", "Lettuce · Tomatoes · Avocado · Cheese · Mayo · Pickle"] },
       "frito-pie":          { "name": "Frito Pie", "prices": ["5.99"] },
-      "hot-dog":            { "name": "Hot Dog", "prices": ["3.99", "6.99"], "desc": "Chili cheese" },
-      "mexican-hotdog":     { "name": "Mexican Hot Dog", "prices": ["3.99", "6.99"], "desc": "Onion, Tomato, Avocado, Mustard & Mayo" },
+      "hot-dog":            { "name": "Hot Dog", "prices": ["3.69", "6.99"], "desc": "Chili Cheese / Plain" },
+      "mexican-hotdog":     { "name": "Mexican Hot Dog", "prices": ["3.69", "6.99"], "desc": "Onion · Tomato · Avocado · Mustard, Mayo" },
 
       "pickle":             { "name": "Dill Pickle", "prices": ["1.99"] },
       "chamoy-pickle":      { "name": "Chamoy Pickle", "prices": ["2.99"] },
@@ -47,7 +47,7 @@
 
       "maranada":    { "name": "Maranada", "prices": [""], "desc": "Corn · Mayo · Nacho Cheese · White Cheese · Valentina" },
       "chilindrinas":{ "name": "Chilindrinas", "prices": [""], "desc": "Cueritos · Cabbage · Tomato · Avocado · Pickle · Onion · Cilantro · Valentina · Crema" },
-      "tostilocos":  { "name": "Tostitos Locos", "prices": [""], "desc": ["Corn · Mayo · Nacho Cheese · White Cheese · Valentina || Cueritos · Cabbage · Tomato · Avocado · Pickle · Onion · Cilantro · Crema"] },
+      "tostilocos":  { "name": "Tostitos Locos", "prices": [""], "desc": ["Corn · Mayo · Nacho Cheese · White Cheese · Valentina || Cueritos · Onion · Cabbage · Tomato · Avocado · Pickle · Cilantro · Crema · Valentina"] },
       "tosticeviche":{ "name": "Tosticeviche", "prices": [""], "desc": "Shrimp · Onion · Lime · Cucumber · Chile · Tomato · Cilantro · Clamato Juice" }
     }
   },
