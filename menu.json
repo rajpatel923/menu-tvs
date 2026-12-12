@@ -23,12 +23,12 @@
 
   "krazy": {
     "items": {
-      "krazy-chamoy-apple": { "name": "Krazy Chamoy Apple", "prices": [""] },
-      "krazy-mango":        { "name": "Krazy Mango", "prices": [""] },
-      "krazy-pineapple":    { "name": "Krazy Pineapple", "prices": [""] },
-      "krazy-watermelon":   { "name": "Krazy Watermelon", "prices": [""] },
-      "krazy-cucumber":     { "name": "Krazy Cucumber", "prices": [""] },
-      "krazy-pickle":       { "name": "Krazy Pickle", "prices": [""] },
+      "krazy-chamoy-apple": { "name": "Krazy Chamoy Apple" },
+      "krazy-mango":        { "name": "Krazy Mango" },
+      "krazy-pineapple":    { "name": "Krazy Pineapple" },
+      "krazy-watermelon":   { "name": "Krazy Watermelon" },
+      "krazy-cucumber":     { "name": "Krazy Cucumber" },
+      "krazy-pickle":       { "name": "Krazy Pickle" },
 
       "corn-cup":           { "name": "Corn Cup", "prices": ["4.99", "5.99", "6.99"], "desc": "Corn, mayo, cheese, lime, chile & lemon pepper" },
       "shrimp-cocktail":    { "name": "Shrimp Cocktail", "prices": ["9.99", "10.99", "11.99"], "desc": "Shrimp, tomato, cilantro, onion, avocado, chile & homemade sauce" },
@@ -36,8 +36,9 @@
       "hot-cheetos":        { "name": "Hot Cheetos & Cheese", "prices": ["5.99"] },
 
       "sandwich":           { "name": "Sandwich", "prices": ["5.55", "6.99"], "desc": ["Chicken Salad / Ham / Grilled Chicken / Turkey", "Croissants / White / Wheat / French", "Lettuce, Tomatoes, Avocado, Cheese, Mayo, Pickle"] },
-      "frito-pie":          { "name": "Frito Pie", "prices": ["5.99", "6.99"] },
+      "frito-pie":          { "name": "Frito Pie", "prices": ["5.99"] },
       "hot-dog":            { "name": "Hot Dog", "prices": ["3.99", "6.99"], "desc": "Chili cheese or Mexican style" },
+      "mexican-hotdog":     { "name": "Mexican Hot Dog", "prices": ["3.99", "6.99"], "desc": "Onion, Tomato, Avocado, Mustard & Mayo" },
 
       "pickle":             { "name": "Dill Pickle", "prices": ["1.99"] },
       "chamoy-pickle":      { "name": "Chamoy Pickle", "prices": ["2.99"] },
@@ -47,7 +48,7 @@
       "maranada":    { "name": "Maranada", "prices": [""], "desc": "Corn · Mayo · Nacho Cheese · White Cheese · Valentina" },
       "chilindrinas":{ "name": "Chilindrinas", "prices": [""], "desc": "Cueritos · Cabbage · Tomato · Avocado · Pickle · Onion · Cilantro · Valentina · Crema" },
       "tostilocos":  { "name": "Tostitos Locos", "prices": [""], "desc": ["Corn · Mayo · Nacho Cheese · White Cheese · Valentina || Cueritos · Cabbage · Tomato · Avocado · Pickle · Onion · Cilantro · Crema"] },
-      "tosticeviche":{ "name": "Tosticeviche", "prices": [""], "desc": "Shrimp · Red Onion · Lime · Cucumber · Chile · Tomato · Cilantro · Clamato Juice" }
+      "tosticeviche":{ "name": "Tosticeviche", "prices": [""], "desc": "Shrimp · Onion · Lime · Cucumber · Chile · Tomato · Cilantro · Clamato Juice" }
     }
   },
 
@@ -62,7 +63,7 @@
         { "name": "Sandía", "es": "Watermelon" }, { "name": "Melón", "es": "Cantaloupe" }, { "name": "Piña", "es": "Pineapple" },
         { "name": "Fresa", "es": "Strawberry" }, { "name": "Limonada", "es": "Lemonade" }, { "name": "Pepino", "es": "Cucumber" }
       ],
-      "fruit-flavors": ["Banana", "Blueberry", "Blue Coconut", "Cherry", "Wild Cherry", "Grape", "Green Apple","Mango", "Sour Lemon", "Lime Green", "Pink Lemonade", "Orange", "Piña Colada", "Pineapple",  "Strawberry", "Watermelon"],
+      "fruit-flavors": ["Banana", "Blueberry", "Blue Coconut", "White Coco", "Cherry", "Wild Cherry", "Grape", "Green Apple","Mango", "Sour Lemon", "Lime Green", "Pink Lemonade", "Orange", "Piña Colada", "Pineapple",  "Strawberry", "Watermelon"],
       "mexican-flavors": ["Angelito · SL ","Diablito · SLCH", "Chamoyada", "Leche Canela", "Margarita", "Pickle Juice", "Tamarindo", "Tutti Frutti"],
       "candy-flavors": ["Tiger Blood", "Bahama Mama", "Blue Raspberry", "Blue Bubblegum", "Pink Bubblegum", "Cotton Candy", "Rainbow", "Root Beer"],
       "sugar-free": ["Cherry", "Strawberry", "Blue Coconut"],
