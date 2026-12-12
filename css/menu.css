@@ -142,5 +142,5 @@
 /* Slightly larger descriptions on the Frutas board for TV readability */
 .board.tight.ac-orange .ds { font-size: 26px; }
 
-/* Smaller ingredient text in the Especiales section */
-.especiales .ds { font-size: 20px; }
+/* Ingredient text in the Especiales section */
+.especiales .ds { font-size: 26px; font-weight: 700; }
