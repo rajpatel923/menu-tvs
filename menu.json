@@ -37,7 +37,7 @@
 
       "sandwich":           { "name": "Sandwich", "prices": ["5.55", "6.99"], "desc": ["Chicken Salad / Ham / Grilled Chicken / Turkey", "Croissants / White / Wheat / French", "Lettuce, Tomatoes, Avocado, Cheese, Mayo, Pickle"] },
       "frito-pie":          { "name": "Frito Pie", "prices": ["5.99"] },
-      "hot-dog":            { "name": "Hot Dog", "prices": ["3.99", "6.99"], "desc": "Chili cheese or Mexican style" },
+      "hot-dog":            { "name": "Hot Dog", "prices": ["3.99", "6.99"], "desc": "Chili cheese" },
       "mexican-hotdog":     { "name": "Mexican Hot Dog", "prices": ["3.99", "6.99"], "desc": "Onion, Tomato, Avocado, Mustard & Mayo" },
 
       "pickle":             { "name": "Dill Pickle", "prices": ["1.99"] },
@@ -63,8 +63,8 @@
         { "name": "Sandía", "es": "Watermelon" }, { "name": "Melón", "es": "Cantaloupe" }, { "name": "Piña", "es": "Pineapple" },
         { "name": "Fresa", "es": "Strawberry" }, { "name": "Limonada", "es": "Lemonade" }, { "name": "Pepino", "es": "Cucumber" }
       ],
-      "fruit-flavors": ["Banana", "Blueberry", "Blue Coconut", "White Coco", "Cherry", "Wild Cherry", "Grape", "Green Apple","Mango", "Sour Lemon", "Lime Green", "Pink Lemonade", "Orange", "Piña Colada", "Pineapple",  "Strawberry", "Watermelon"],
-      "mexican-flavors": ["Angelito · SL ","Diablito · SLCH", "Chamoyada", "Leche Canela", "Margarita", "Pickle Juice", "Tamarindo", "Tutti Frutti"],
+      "fruit-flavors": ["Banana", "Blueberry", "Blue Coconut", "Cherry", "Wild Cherry", "Grape", "Green Apple","Mango", "Sour Lemon", "Lime Green", "Pink Lemonade", "Orange", "Piña Colada", "Pineapple",  "Strawberry", "Watermelon"],
+      "mexican-flavors": ["Angelito · SL ","Diablito · SLCH", "Chamoyada", "Leche Canela", "Margarita", "Pickle Juice", "Tamarindo", "White Coco"],
       "candy-flavors": ["Tiger Blood", "Bahama Mama", "Blue Raspberry", "Blue Bubblegum", "Pink Bubblegum", "Cotton Candy", "Rainbow", "Root Beer"],
       "sugar-free": ["Cherry", "Strawberry", "Blue Coconut"],
       "toppings": ["Salt", "Lime", "Chile", "Chamoy"]
