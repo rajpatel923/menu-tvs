@@ -46,8 +46,8 @@
       "cucumber-pickle-juice": { "name": "Cucumber w/ Pickle Juice", "prices": ["5.99"] },
 
       "maranada":    { "name": "Maranada", "prices": [""], "desc": "Corn · Mayo · Nacho Cheese · White Cheese · Valentina" },
-      "chilindrinas":{ "name": "Chilindrinas", "prices": [""], "desc": "Cueritos · Cabbage · Tomato · Avocado · Pickle · Onion · Cilantro · Valentina · Crema" },
-      "tostilocos":  { "name": "Tostitos Locos", "prices": [""], "desc": ["Corn · Mayo · Nacho Cheese · White Cheese · Valentina || Cueritos · Onion Cabbage · Tomato · Avocado · Pickle Cilantro · Crema · Valentina"] },
+      "chilindrinas":{ "name": "Chilindrinas", "prices": [""], "desc": "Cueritos · Cabbage · Tomato · Avocado · Pickle · Onion · Cilantro · Valentina · Crema · Jalapeño" },
+      "tostilocos":  { "name": "Tostitos Locos", "prices": [""], "desc": ["Corn · Mayo · Nacho Cheese · White Cheese · Valentina || Cueritos · Onion Cabbage · Tomato · Avocado · Pickle Cilantro · Crema · Valentina · Jalapeño"] },
       "tosticeviche":{ "name": "Tosticeviche", "prices": [""], "desc": "Shrimp · Onion · Lime · Cucumber · Chile · Tomato · Cilantro · Clamato Juice" }
     }
   },
